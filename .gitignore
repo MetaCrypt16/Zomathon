@@ -1,0 +1,7 @@
+.csao/
+__pycache__/
+.venv/
+myenv/
+venv/
+personal/
+data/*.txt

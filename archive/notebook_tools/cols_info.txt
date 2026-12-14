@@ -1,0 +1,2 @@
+Products: ['Unnamed: 0', 'vendor_id', 'product_id', 'name', 'unit_price']
+Vendors: ['Unnamed: 0', 'vendor_id', 'chain_id', 'geohash', 'primary_cuisine']

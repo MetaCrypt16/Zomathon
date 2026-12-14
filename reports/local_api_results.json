@@ -1,0 +1,17 @@
+{
+  "ranking": "xgboost",
+  "requests": 200,
+  "client_workers": 8,
+  "p50_ms": 123.01655000192113,
+  "p95_ms": 196.13791999290697,
+  "max_ms": 261.1961000075098,
+  "errors": 0,
+  "checks": [
+    "cart update",
+    "available menu",
+    "new customer",
+    "new restaurant and item",
+    "empty menu",
+    "impression, click, add-on and checkout logging"
+  ]
+}

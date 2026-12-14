@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "shadow cart changes preserve the existing rail",
+    "experiment rails, impression, click, attach, order and abandonment"
+  ],
+  "data": "synthetic staging checkout; no customer traffic"
+}

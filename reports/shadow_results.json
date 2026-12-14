@@ -1,0 +1,112 @@
+{
+  "carts": 400,
+  "restaurants": 340,
+  "workers": 8,
+  "menu_source": "products_sg.txt",
+  "overall": {
+    "requests": 1200,
+    "errors": 0,
+    "empty_recommendations": 0,
+    "no_eligible_items_in_historical_menu": 136,
+    "p50_ms": 90.94979999645147,
+    "p95_ms": 117.76473499485292,
+    "p99_ms": 127.38191698270384,
+    "requests_over_300_ms": 4,
+    "max_ms": 574.6311999973841,
+    "mean_distinct_recommendations": 9.951666666666666,
+    "completed_basket_recall_at_10": 0.6782864282076466
+  },
+  "segments": {
+    "scenario:historical_customer": {
+      "requests": 858,
+      "errors": 0,
+      "empty_recommendations": 0,
+      "no_eligible_items_in_historical_menu": 6,
+      "p50_ms": 95.9796999959508,
+      "p95_ms": 118.9491100012674,
+      "p99_ms": 127.6682309870375,
+      "requests_over_300_ms": 2,
+      "max_ms": 325.33049999619834,
+      "mean_distinct_recommendations": 9.962703962703962,
+      "completed_basket_recall_at_10": 0.6928660005668934
+    },
+    "scenario:new_customer": {
+      "requests": 222,
+      "errors": 0,
+      "empty_recommendations": 0,
+      "no_eligible_items_in_historical_menu": 10,
+      "p50_ms": 55.56950000755023,
+      "p95_ms": 73.40432002092712,
+      "p99_ms": 82.4687949795043,
+      "requests_over_300_ms": 1,
+      "max_ms": 574.6311999973841,
+      "mean_distinct_recommendations": 9.882882882882884,
+      "completed_basket_recall_at_10": 0.6086996336996336
+    },
+    "scenario:new_restaurant": {
+      "requests": 120,
+      "errors": 0,
+      "empty_recommendations": 0,
+      "no_eligible_items_in_historical_menu": 120,
+      "p50_ms": 81.32209998439066,
+      "p95_ms": 106.31639002240263,
+      "p99_ms": 119.3522550223861,
+      "requests_over_300_ms": 1,
+      "max_ms": 341.0374000086449,
+      "mean_distinct_recommendations": 10.0,
+      "completed_basket_recall_at_10": 0.7075448361162646
+    },
+    "menu_size:large": {
+      "requests": 1086,
+      "errors": 0,
+      "empty_recommendations": 0,
+      "no_eligible_items_in_historical_menu": 120,
+      "p50_ms": 91.07874998881016,
+      "p95_ms": 118.00150000635767,
+      "p99_ms": 128.131184996164,
+      "requests_over_300_ms": 4,
+      "max_ms": 574.6311999973841,
+      "mean_distinct_recommendations": 10.0,
+      "completed_basket_recall_at_10": 0.6504774194519269
+    },
+    "menu_size:small": {
+      "requests": 114,
+      "errors": 0,
+      "empty_recommendations": 0,
+      "no_eligible_items_in_historical_menu": 16,
+      "p50_ms": 89.75749999808613,
+      "p95_ms": 107.97762498550581,
+      "p99_ms": 118.46911098982676,
+      "requests_over_300_ms": 0,
+      "max_ms": 119.97719999635592,
+      "mean_distinct_recommendations": 9.491228070175438,
+      "completed_basket_recall_at_10": 0.947940074906367
+    }
+  },
+  "server_monitor": {
+    "errors": 0,
+    "snapshots": [
+      {
+        "snapshot_id": "2026-12-13T01:55:20.716834+00:00",
+        "algorithm": "menu_fallback",
+        "requests": 135,
+        "empty_recommendations": 0,
+        "p95_server_ranking_ms": 55.921179981669404
+      },
+      {
+        "snapshot_id": "2026-12-13T01:55:20.716834+00:00",
+        "algorithm": "restaurant_fallback",
+        "requests": 213,
+        "empty_recommendations": 0,
+        "p95_server_ranking_ms": 23.561720008729008
+      },
+      {
+        "snapshot_id": "2026-12-13T01:55:20.716834+00:00",
+        "algorithm": "xgboost",
+        "requests": 852,
+        "empty_recommendations": 0,
+        "p95_server_ranking_ms": 75.14468999142986
+      }
+    ]
+  }
+}

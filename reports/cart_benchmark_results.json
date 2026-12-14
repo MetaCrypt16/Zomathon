@@ -1,0 +1,474 @@
+{
+  "fit_start_day": 56,
+  "test_start_day": 72,
+  "fit_carts": 8000,
+  "test_carts": 5000,
+  "seed": 42,
+  "metrics": {
+    "tifu_knn": {
+      "queries": 5000,
+      "precision_at_10": 0.0861,
+      "recall_at_10": 0.6238011105561105,
+      "ndcg_at_10": 0.40676680517302466,
+      "offline_hit_rate_at_10": 0.6838,
+      "candidate_recall": 0.8830667460317462,
+      "carts_without_candidates": 189,
+      "segments": {
+        "availability=has_candidates": {
+          "queries": 4811,
+          "precision_at_10": 0.08948243608397423,
+          "recall_at_10": 0.6483071196800151,
+          "ndcg_at_10": 0.422746627700088,
+          "offline_hit_rate_at_10": 0.7106630638120973
+        },
+        "availability=no_candidates": {
+          "queries": 189,
+          "precision_at_10": 0.0,
+          "recall_at_10": 0.0,
+          "ndcg_at_10": 0.0,
+          "offline_hit_rate_at_10": 0.0
+        },
+        "cart=multiple": {
+          "queries": 1392,
+          "precision_at_10": 0.09274425287356323,
+          "recall_at_10": 0.5953933060075302,
+          "ndcg_at_10": 0.3831015513676734,
+          "offline_hit_rate_at_10": 0.6724137931034483
+        },
+        "cart=single": {
+          "queries": 3608,
+          "precision_at_10": 0.08353658536585366,
+          "recall_at_10": 0.6347611061025694,
+          "ndcg_at_10": 0.41589708047708474,
+          "offline_hit_rate_at_10": 0.6881929046563193
+        },
+        "customer=new": {
+          "queries": 1033,
+          "precision_at_10": 0.0819941916747338,
+          "recall_at_10": 0.5956913904638976,
+          "ndcg_at_10": 0.379245356010321,
+          "offline_hit_rate_at_10": 0.6602129719264279
+        },
+        "customer=returning": {
+          "queries": 3967,
+          "precision_at_10": 0.0871691454499622,
+          "recall_at_10": 0.6311208334840803,
+          "ndcg_at_10": 0.4139333433593299,
+          "offline_hit_rate_at_10": 0.6899420216788505
+        },
+        "hour=00-05": {
+          "queries": 186,
+          "precision_at_10": 0.09516129032258064,
+          "recall_at_10": 0.5968189964157705,
+          "ndcg_at_10": 0.38667344252069785,
+          "offline_hit_rate_at_10": 0.6666666666666666
+        },
+        "hour=06-11": {
+          "queries": 1036,
+          "precision_at_10": 0.09005791505791506,
+          "recall_at_10": 0.6552629159772017,
+          "ndcg_at_10": 0.4364796416774503,
+          "offline_hit_rate_at_10": 0.7065637065637066
+        },
+        "hour=12-17": {
+          "queries": 2000,
+          "precision_at_10": 0.08760000000000001,
+          "recall_at_10": 0.6362012806637807,
+          "ndcg_at_10": 0.41435417860751617,
+          "offline_hit_rate_at_10": 0.702
+        },
+        "hour=18-23": {
+          "queries": 1778,
+          "precision_at_10": 0.0811586051743532,
+          "recall_at_10": 0.5943432380018432,
+          "ndcg_at_10": 0.3830210908680554,
+          "offline_hit_rate_at_10": 0.6518560179977503
+        },
+        "restaurant=chain": {
+          "queries": 4167,
+          "precision_at_10": 0.08456923446124309,
+          "recall_at_10": 0.6163155512327578,
+          "ndcg_at_10": 0.3994811825275209,
+          "offline_hit_rate_at_10": 0.6767458603311735
+        },
+        "restaurant=independent": {
+          "queries": 833,
+          "precision_at_10": 0.09375750300120048,
+          "recall_at_10": 0.6612468797042627,
+          "ndcg_at_10": 0.44321241089188923,
+          "offline_hit_rate_at_10": 0.7190876350540216
+        }
+      }
+    },
+    "cart_aware": {
+      "queries": 5000,
+      "precision_at_10": 0.08511999999999999,
+      "recall_at_10": 0.6194824353424353,
+      "ndcg_at_10": 0.4057921146965348,
+      "offline_hit_rate_at_10": 0.682,
+      "candidate_recall": 0.8830469841269841,
+      "carts_without_candidates": 189,
+      "segments": {
+        "availability=has_candidates": {
+          "queries": 4811,
+          "precision_at_10": 0.08846393681147371,
+          "recall_at_10": 0.6438187854317556,
+          "ndcg_at_10": 0.42173364653557976,
+          "offline_hit_rate_at_10": 0.7087923508626065
+        },
+        "availability=no_candidates": {
+          "queries": 189,
+          "precision_at_10": 0.0,
+          "recall_at_10": 0.0,
+          "ndcg_at_10": 0.0,
+          "offline_hit_rate_at_10": 0.0
+        },
+        "cart=multiple": {
+          "queries": 1392,
+          "precision_at_10": 0.09303160919540229,
+          "recall_at_10": 0.6115975798626662,
+          "ndcg_at_10": 0.39562926353492817,
+          "offline_hit_rate_at_10": 0.6910919540229885
+        },
+        "cart=single": {
+          "queries": 3608,
+          "precision_at_10": 0.08206762749445677,
+          "recall_at_10": 0.6225244860153396,
+          "ndcg_at_10": 0.4097130373176425,
+          "offline_hit_rate_at_10": 0.6784922394678492
+        },
+        "customer=new": {
+          "queries": 1033,
+          "precision_at_10": 0.07850919651500483,
+          "recall_at_10": 0.5760364326434027,
+          "ndcg_at_10": 0.36447755952468547,
+          "offline_hit_rate_at_10": 0.6456921587608906
+        },
+        "customer=returning": {
+          "queries": 3967,
+          "precision_at_10": 0.08684144189563904,
+          "recall_at_10": 0.6307956999726598,
+          "ndcg_at_10": 0.41655035404428387,
+          "offline_hit_rate_at_10": 0.6914544996218805
+        },
+        "hour=00-05": {
+          "queries": 186,
+          "precision_at_10": 0.08924731182795699,
+          "recall_at_10": 0.5599910394265233,
+          "ndcg_at_10": 0.3781114368332855,
+          "offline_hit_rate_at_10": 0.6290322580645161
+        },
+        "hour=06-11": {
+          "queries": 1036,
+          "precision_at_10": 0.08880308880308882,
+          "recall_at_10": 0.6515685328185328,
+          "ndcg_at_10": 0.42582836370166316,
+          "offline_hit_rate_at_10": 0.7065637065637066
+        },
+        "hour=12-17": {
+          "queries": 2000,
+          "precision_at_10": 0.0859,
+          "recall_at_10": 0.6277133838383838,
+          "ndcg_at_10": 0.4146333572981526,
+          "offline_hit_rate_at_10": 0.696
+        },
+        "hour=18-23": {
+          "queries": 1778,
+          "precision_at_10": 0.08166479190101238,
+          "recall_at_10": 0.5977514486513361,
+          "ndcg_at_10": 0.387068024094744,
+          "offline_hit_rate_at_10": 0.65748031496063
+        },
+        "restaurant=chain": {
+          "queries": 4167,
+          "precision_at_10": 0.08401727861771059,
+          "recall_at_10": 0.6134262292649623,
+          "ndcg_at_10": 0.40061353479531764,
+          "offline_hit_rate_at_10": 0.6753059755219583
+        },
+        "restaurant=independent": {
+          "queries": 833,
+          "precision_at_10": 0.09063625450180073,
+          "recall_at_10": 0.6497780064406715,
+          "ndcg_at_10": 0.43169744776780955,
+          "offline_hit_rate_at_10": 0.7154861944777912
+        }
+      }
+    },
+    "cart_aware_xgboost": {
+      "queries": 5000,
+      "precision_at_10": 0.0872,
+      "recall_at_10": 0.632387594072594,
+      "ndcg_at_10": 0.41795407992408984,
+      "offline_hit_rate_at_10": 0.695,
+      "candidate_recall": 0.8830469841269841,
+      "carts_without_candidates": 189,
+      "segments": {
+        "availability=has_candidates": {
+          "queries": 4811,
+          "precision_at_10": 0.09062564955310747,
+          "recall_at_10": 0.657230922960501,
+          "ndcg_at_10": 0.43437339422582594,
+          "offline_hit_rate_at_10": 0.7223030554978175
+        },
+        "availability=no_candidates": {
+          "queries": 189,
+          "precision_at_10": 0.0,
+          "recall_at_10": 0.0,
+          "ndcg_at_10": 0.0,
+          "offline_hit_rate_at_10": 0.0
+        },
+        "cart=multiple": {
+          "queries": 1392,
+          "precision_at_10": 0.094683908045977,
+          "recall_at_10": 0.6163078859199549,
+          "ndcg_at_10": 0.4113157671602952,
+          "offline_hit_rate_at_10": 0.6961206896551724
+        },
+        "cart=single": {
+          "queries": 3608,
+          "precision_at_10": 0.08431263858093127,
+          "recall_at_10": 0.6385912952223928,
+          "ndcg_at_10": 0.4205152028085693,
+          "offline_hit_rate_at_10": 0.6945676274944568
+        },
+        "customer=new": {
+          "queries": 1033,
+          "precision_at_10": 0.08005808325266216,
+          "recall_at_10": 0.591600208976782,
+          "ndcg_at_10": 0.36971466393719715,
+          "offline_hit_rate_at_10": 0.665053242981607
+        },
+        "customer=returning": {
+          "queries": 3967,
+          "precision_at_10": 0.0890597428787497,
+          "recall_at_10": 0.6430085592361872,
+          "ndcg_at_10": 0.43051554115788354,
+          "offline_hit_rate_at_10": 0.7027980841946055
+        },
+        "hour=00-05": {
+          "queries": 186,
+          "precision_at_10": 0.09086021505376343,
+          "recall_at_10": 0.5826612903225806,
+          "ndcg_at_10": 0.3833256080726372,
+          "offline_hit_rate_at_10": 0.6612903225806451
+        },
+        "hour=06-11": {
+          "queries": 1036,
+          "precision_at_10": 0.09121621621621623,
+          "recall_at_10": 0.6620598915241772,
+          "ndcg_at_10": 0.4485224804338276,
+          "offline_hit_rate_at_10": 0.7142857142857143
+        },
+        "hour=12-17": {
+          "queries": 2000,
+          "precision_at_10": 0.0877,
+          "recall_at_10": 0.6379737012987012,
+          "ndcg_at_10": 0.42170803180311545,
+          "offline_hit_rate_at_10": 0.705
+        },
+        "hour=18-23": {
+          "queries": 1778,
+          "precision_at_10": 0.08391451068616422,
+          "recall_at_10": 0.6140166030070416,
+          "ndcg_at_10": 0.3995424539838369,
+          "offline_hit_rate_at_10": 0.6760404949381328
+        },
+        "restaurant=chain": {
+          "queries": 4167,
+          "precision_at_10": 0.0859371250299976,
+          "recall_at_10": 0.624336594530979,
+          "ndcg_at_10": 0.41090999134251877,
+          "offline_hit_rate_at_10": 0.6870650347972163
+        },
+        "restaurant=independent": {
+          "queries": 833,
+          "precision_at_10": 0.09351740696278513,
+          "recall_at_10": 0.6726619219116218,
+          "ndcg_at_10": 0.4531914354095716,
+          "offline_hit_rate_at_10": 0.7346938775510204
+        }
+      },
+      "candidate_roc_auc": 0.7789861362706787
+    }
+  },
+  "sequential_replay_examples": [
+    {
+      "order_id": 1615010,
+      "stages": [
+        {
+          "cart": [
+            33391
+          ],
+          "top_10": [
+            158818,
+            15018,
+            14023,
+            5122,
+            101850,
+            98906,
+            44817,
+            161810,
+            58246,
+            134111
+          ]
+        },
+        {
+          "cart": [
+            33391,
+            101850
+          ],
+          "top_10": [
+            158818,
+            15018,
+            14023,
+            5122,
+            88004,
+            98906,
+            44817,
+            161810,
+            58246,
+            134111
+          ]
+        },
+        {
+          "cart": [
+            33391,
+            101850,
+            129463
+          ],
+          "top_10": [
+            158818,
+            134827,
+            134111,
+            15018,
+            101575,
+            14023,
+            137481,
+            5122,
+            88004,
+            98906
+          ]
+        }
+      ]
+    },
+    {
+      "order_id": 221703,
+      "stages": [
+        {
+          "cart": [
+            105753
+          ],
+          "top_10": [
+            31754,
+            100262,
+            74558,
+            118646,
+            41079,
+            175305,
+            119663,
+            180640,
+            111248,
+            144104
+          ]
+        },
+        {
+          "cart": [
+            105753,
+            115403
+          ],
+          "top_10": [
+            31754,
+            118646,
+            175305,
+            44465,
+            112417,
+            111248,
+            55988,
+            177539,
+            100262,
+            74558
+          ]
+        },
+        {
+          "cart": [
+            105753,
+            115403,
+            121936
+          ],
+          "top_10": [
+            31754,
+            118646,
+            109933,
+            175305,
+            44465,
+            111948,
+            154551,
+            112417,
+            111248,
+            55988
+          ]
+        }
+      ]
+    },
+    {
+      "order_id": 617148,
+      "stages": [
+        {
+          "cart": [
+            1442
+          ],
+          "top_10": [
+            70909,
+            37622,
+            27103,
+            174198,
+            28366,
+            42542,
+            14485,
+            91170,
+            27780,
+            14050
+          ]
+        },
+        {
+          "cart": [
+            1442,
+            38692
+          ],
+          "top_10": [
+            14485,
+            70909,
+            50193,
+            27103,
+            27038,
+            37622,
+            71143,
+            58356,
+            174198,
+            28366
+          ]
+        },
+        {
+          "cart": [
+            1442,
+            38692,
+            70909
+          ],
+          "top_10": [
+            27038,
+            14485,
+            50193,
+            27103,
+            37622,
+            18631,
+            71143,
+            58356,
+            174198,
+            28366
+          ]
+        }
+      ]
+    }
+  ]
+}

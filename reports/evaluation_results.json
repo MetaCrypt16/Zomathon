@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "fit_start_day": 56,
+  "test_start_day": 72,
+  "orders_by_window": {
+    "history": 1276735,
+    "fit": 357701,
+    "test": 365564
+  },
+  "source": "orders_sg.txt",
+  "train_carts": 8000,
+  "test_carts": 5000,
+  "train_candidate_rows": 275690,
+  "test_candidate_rows": 166053,
+  "test_carts_without_candidates": 189,
+  "candidate_recall": 0.8792126767676768,
+  "features": [
+    "tifu_score",
+    "global_popularity",
+    "vendor_popularity",
+    "user_history_orders",
+    "days_since_last_order",
+    "cart_size",
+    "hour",
+    "day_of_week",
+    "cart_history_affinity"
+  ],
+  "metrics": {
+    "TIFU-KNN": {
+      "recall_at_10": 0.6282801942501942,
+      "ndcg_at_10": 0.40963967976502136
+    },
+    "TIFU-KNN + XGBoost": {
+      "recall_at_10": 0.6272180802530802,
+      "ndcg_at_10": 0.417020021824715
+    },
+    "TIFU-KNN + LightGBM": {
+      "recall_at_10": 0.6270721084471085,
+      "ndcg_at_10": 0.41727936730022885
+    }
+  }
+}
